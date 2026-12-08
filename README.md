@@ -33,6 +33,10 @@ Construo sistemas web de ponta a ponta, do levantamento de requisitos e do banco
 | **RH PRODES** | Gestão de **+200 bolsistas**, centralizando dados pessoais, lotação, situação e pagamentos em uma base única. | Python · SQL |
 | **[Agro PB em Dados](https://github.com/genuinovictor/agro-pb-pipeline)** | Pipeline ETL com dados do IBGE sobre as lavouras da Paraíba: extração com retentativas, regras de qualidade, modelo dimensional em SQL e dashboard. | Python · pandas · SQL · Streamlit |
 | **[Go Wallet API](https://github.com/genuinovictor/go-wallet-api)** | Carteira digital com transferências seguras sob concorrência, idempotência e write-ahead log. Zero dependências, testada com detector de race. | Go · REST · Docker |
+| **[Transparência PB](https://portif-lio-oficial.vercel.app/transparencia/)** | Painel ao vivo dos gastos do Governo da Paraíba e dos 223 municípios, consultando a API do Tesouro Nacional. | JavaScript · Chart.js · API |
+| **[Clima x Safra](https://github.com/genuinovictor/clima-safra-pb)** | Impacto da chuva nas safras de feijão e milho da PB: IBGE + NASA, regressão e modelo preditivo. | Python · statsmodels · scikit-learn |
+| **[Help Desk](https://github.com/genuinovictor/helpdesk-django-vue)** | Sistema de chamados com SLA, perfis de acesso e painel de indicadores. Sobe com um comando via Docker. | Django · Vue 3 · Docker |
+| **[Bolsistas API](https://github.com/genuinovictor/bolsistas-api-spring)** | API de gestão de bolsistas com CPF mascarado (LGPD) e folha proporcional e idempotente. | Java · Spring Boot · Flyway |
 | **[Portfólio](https://portif-lio-oficial.vercel.app)** | Minha trajetória e meus projetos. | HTML · CSS · JavaScript |
 
 > 🔒 Os sistemas da EMPAER são de uso interno do Governo da Paraíba, por isso o código-fonte não é público.
