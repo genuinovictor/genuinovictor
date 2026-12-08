@@ -31,6 +31,8 @@ Construo sistemas web de ponta a ponta, do levantamento de requisitos e do banco
 |---|---|---|
 | **EMPAER Atende** | Porta de entrada das demandas dos agricultores familiares: cada solicitação vira um chamado, acompanhado por extensionistas e coordenadores até a conclusão. **+1.000 usuários.** | Django · Vue.js · SQL |
 | **RH PRODES** | Gestão de **+200 bolsistas**, centralizando dados pessoais, lotação, situação e pagamentos em uma base única. | Python · SQL |
+| **[Agro PB em Dados](https://github.com/genuinovictor/agro-pb-pipeline)** | Pipeline ETL com dados do IBGE sobre as lavouras da Paraíba: extração com retentativas, regras de qualidade, modelo dimensional em SQL e dashboard. | Python · pandas · SQL · Streamlit |
+| **[Go Wallet API](https://github.com/genuinovictor/go-wallet-api)** | Carteira digital com transferências seguras sob concorrência, idempotência e write-ahead log. Zero dependências, testada com detector de race. | Go · REST · Docker |
 | **[Portfólio](https://portif-lio-oficial.vercel.app)** | Minha trajetória e meus projetos. | HTML · CSS · JavaScript |
 
 > 🔒 Os sistemas da EMPAER são de uso interno do Governo da Paraíba, por isso o código-fonte não é público.
